@@ -1,3 +1,4 @@
 "Initial App" 
 "Feature 1 added" 
 "Feature 2 added" 
+"Bug fixed during release testing" 
